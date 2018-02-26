@@ -9,7 +9,7 @@ git checkout development
 
 if you want to create other new branches
 
-git checkout -b <nameofbranch>
+> git checkout -b <nameofbranch>
 
 **Only use development or a new branch to make changes, don't use the Master Branch.**
 **Never pull a request if you are the creator of that request.**
