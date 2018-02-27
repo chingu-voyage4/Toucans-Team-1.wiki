@@ -55,7 +55,7 @@ https://github.com/xfiveco/css-coding-standards
 ## JavaScript
 https://www.w3schools.com/js/js_conventions.asp
 
-Team Members:
+## Team Members:
 * tasesmuemils
 * KrakenWhisperer
 * dirkduplooy
