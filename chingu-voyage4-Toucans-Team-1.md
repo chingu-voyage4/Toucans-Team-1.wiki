@@ -21,4 +21,41 @@ To create a start page for a website to evaluate resources for studying Web Deve
 # Expectation:
 That each of us will submit a daily (M-F) standup (initially) and maintain a general understanding and desire to help one another through this process.
 
+# Vision
+Work together, support one another, and learn from one another to finish our project.
 
+# Standups
+Daily (M-F) Slack "standups" answering these three questions:
+
+* What I did today?
+* What I’m working on tomorrow?
+* Is there anything blocking my path? (ex. I need to learn x, I don’t understand y)
+
+# GitHub Issues and Project Board
+We will log issues in GitHub to assign tasks and discuss issues. We'll use waffle.io to keep track of the overall project.
+
+# Our Stack
+HTML5
+CSS3
+ Flexbox
+ Grid
+ Bootstrap (if needed)
+JavaScript (if needed)
+jQuery (if needed)
+
+# Coding Standards:
+## HTML
+https://www.w3schools.com/html/html5_syntax.asp
+https://github.com/xfiveco/html-coding-standards
+
+## CSS
+https://google.github.io/styleguide/htmlcssguide.html
+https://github.com/xfiveco/css-coding-standards
+
+## JavaScript
+https://www.w3schools.com/js/js_conventions.asp
+
+Team Members:
+* tasesmuemils
+* KrakenWhisperer
+* dirkduplooy
