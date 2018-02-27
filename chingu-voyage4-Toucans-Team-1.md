@@ -14,3 +14,11 @@ git checkout -b \<nameofbranch>
 Only use development or a new branch to make changes, don't use the Master Branch.
 Never pull a request if you are the creator of that request.
 
+# Goal:
+
+To create a start page for a website to evaluate resources for studying Web Development.
+
+# Expectation:
+That each of us will submit a daily (M-F) standup (initially) and maintain a general understanding and desire to help one another through this process.
+
+
