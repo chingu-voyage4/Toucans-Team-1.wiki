@@ -55,6 +55,9 @@ https://github.com/xfiveco/css-coding-standards
 ## JavaScript
 https://www.w3schools.com/js/js_conventions.asp
 
+## Bootstrap 4
+https://getbootstrap.com/docs/4.0/getting-started/introduction/
+
 ## Team Members:
 * tasesmuemils
 * KrakenWhisperer
